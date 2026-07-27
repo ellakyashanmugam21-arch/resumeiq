@@ -1,34 +1,36 @@
-import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 
 export default function Hero() {
   return (
-    <section className="text-center py-24 px-6">
+    <section className="min-h-[80vh] flex flex-col justify-center items-center bg-gradient-to-br from-blue-100 to-white">
 
-      <motion.h1
-        initial={{ opacity: 0, y: -30 }}
-        animate={{ opacity: 1, y: 0 }}
-        className="text-6xl font-extrabold"
-      >
-        Analyze.
-        <span className="text-cyan-400"> Improve.</span>
-        <br />
-        Get Hired.
-      </motion.h1>
+      <h1 className="text-6xl font-extrabold text-center">
+        AI Resume Analyzer
+      </h1>
 
-      <p className="text-gray-400 mt-8 text-xl max-w-3xl mx-auto">
-        Upload your resume, analyze your skills, compare with job
-        descriptions, and improve your chances of getting hired.
+      <p className="text-xl mt-6 text-gray-600 text-center max-w-2xl">
+        Upload your resume, receive an ATS score, identify missing skills,
+        and discover matching jobs instantly.
       </p>
 
-      <div className="mt-10 space-x-5">
-        <button className="bg-cyan-500 px-8 py-4 rounded-xl hover:bg-cyan-600">
-          Get Started
-        </button>
+      <div className="mt-10 flex gap-5">
 
-        <button className="border border-cyan-400 px-8 py-4 rounded-xl">
-          View Demo
-        </button>
+        <Link
+          to="/register"
+          className="bg-blue-600 text-white px-7 py-3 rounded-xl"
+        >
+          Get Started
+        </Link>
+
+        <Link
+          to="/login"
+          className="border border-blue-600 text-blue-600 px-7 py-3 rounded-xl"
+        >
+          Login
+        </Link>
+
       </div>
+
     </section>
   );
 }

@@ -4,7 +4,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.db.init_db import init_db
 
 from app.routes.auth import router as auth_router
-
+from app.routes.resume import router as resume_router
 app = FastAPI(
     title="ResumeIQ API",
     version="1.0.0"
@@ -45,3 +45,4 @@ def health():
 
 
 app.include_router(auth_router)
+app.include_router(resume_router)

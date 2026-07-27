@@ -1,13 +1,18 @@
 import { Link } from "react-router-dom";
 
-function Navbar() {
+export default function Navbar() {
   return (
-    <nav className="flex items-center justify-between px-8 py-5 shadow-md bg-white">
-      <h1 className="text-2xl font-bold text-blue-600">
+    <nav className="flex justify-between items-center px-10 py-5 bg-white shadow">
+
+      <Link
+        to="/"
+        className="text-3xl font-bold text-blue-600"
+      >
         ResumeIQ
-      </h1>
+      </Link>
 
       <div className="space-x-4">
+
         <Link
           to="/login"
           className="text-gray-700 hover:text-blue-600"
@@ -17,13 +22,13 @@ function Navbar() {
 
         <Link
           to="/register"
-          className="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700"
+          className="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700"
         >
           Register
         </Link>
+
       </div>
+
     </nav>
   );
 }
-
-export default Navbar;
